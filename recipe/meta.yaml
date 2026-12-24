@@ -3,7 +3,7 @@
 
 package:
   name: r-ptw
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3c5ff31b3d5e9a752fe632b7db00ac820a70b36dd52c1a96e502f34c0a8c5558
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
